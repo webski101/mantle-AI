@@ -23,8 +23,4 @@ Mantle organizations already have data, but not enough understanding. Mantle Cop
 - helper functions for treasury/governance analysis
 - OpenAI-ready copilot route
 
-## Environment
-Create a `.env.local` file with:
 
-```bash
-OPENAI_API_KEY=your_key_here
